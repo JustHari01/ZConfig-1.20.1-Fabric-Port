@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "zconfig",
+  "version": "${version}",
+  "name": "ZConfig (UNOFFICIAL)",
+  "description": "Unofficial Fabric 1.20.1 backport of ZConfig, a TOML configuration library for mod developers.",
+  "authors": [
+    "ZenXArch",
+    "Hari_Porter"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/zconfig",
+    "sources": "https://github.com/JustHari01/ZConfig-1.20.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/ZConfig-1.20.1-Fabric-Port/issues"
+  },
+  "license": "MPL-2.0",
+  "icon": "assets/zconfig/icon.png",
+  "environment": "*",
+  "entrypoints": {},
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.14.22",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  }
+}

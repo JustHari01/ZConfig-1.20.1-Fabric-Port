@@ -1,0 +1,37 @@
+plugins {
+    id 'fabric-loom' version '1.10.5'
+    id 'java-library'
+}
+
+group = 'org.codeberg.zenxarch.zconfig'
+version = providers.gradleProperty('mod_version').get()
+base.archivesName = 'zconfig-fabric-1.20.1-unofficial'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.20.1'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.14.22'
+
+    include api('com.electronwill.night-config:toml:3.8.3')
+    include api('com.electronwill.night-config:core:3.8.3')
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand version: project.version
+    }
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(17)
+    withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 17
+}

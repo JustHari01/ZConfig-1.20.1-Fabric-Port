@@ -1,0 +1,8 @@
+ZConfig was created by ZenXArch.
+Upstream source: https://codeberg.org/ZenXArch/FastNoise
+Ported source snapshot: https://codeberg.org/ZenXArch/FastNoise/commit/1772f644d82be9be32a2e302bfc48add9e4fa218
+Upstream project: https://modrinth.com/mod/zconfig
+
+This unofficial Fabric backport is based on the upstream ZConfig source and
+is distributed under the Mozilla Public License 2.0. The upstream project is
+not affiliated with or endorsed by this backport.

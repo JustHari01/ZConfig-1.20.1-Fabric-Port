@@ -1,0 +1,11 @@
+.gradle/
+build/
+run/
+logs/
+*.log
+*.hprof
+*.tmp
+.idea/
+.vscode/
+*.iml
+crash-reports/
